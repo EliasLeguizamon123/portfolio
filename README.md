@@ -5,9 +5,8 @@
 ## Tech stack 
 - NextJS
 - Tailwind
-- Gemini IA
 
 ## Todo: 
 
-- [X] Add about section with IA Chat
+- [X] Add about section with professional summary
 - [ ] Add more cool proyects

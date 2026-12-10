@@ -85,16 +85,3 @@ export async function getUserContributions(username: string) {
         return error;
     }
 }
-
-
-
-export async function sendQuestion (question: string) {
-    const response = await fetch("/api/chat", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ question }),
-    });
-
-    const data = await response.json();
-    return data.answer ?? "Sorry, I couldn't process that request.";
-}
